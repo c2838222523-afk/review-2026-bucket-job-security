@@ -2,15 +2,19 @@
 
 v1: flat draft — a generic two-star shrug about putting off repairs.
     No second person, no concrete scene, no landing.
-v2 (planned): give it a landlord, a leak, March-to-December span, and
-    let the bucket under the leak end up with more job security than me.
+v2: one scene, one landing. A second person (the landlord) and a real
+    consequence: I promised in March to fix the leak myself, so by
+    December the bucket under it is a named, rostered member of the
+    household — with more job security than me. The March-to-December
+    span does the numbers work; the short tail lands the roast.
 """
 
 import os
 
 LINE = (
-    "Two stars: I spent 2026 meaning to fix things around the flat "
-    "and mostly just learned to live around them."
+    "Two stars: in March I told my landlord I'd fix the leak myself, "
+    "and by December the bucket under it had a name, a rota, "
+    "and more job security than me."
 )
 
 
